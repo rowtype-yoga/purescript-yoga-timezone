@@ -1,0 +1,29 @@
+package:
+  name: yoga-timezone
+  dependencies:
+    - prelude
+    - maybe
+    - datetime
+    - yoga-json
+    - foreign
+    - strings
+    - either
+    - foldable-traversable
+    - arrays
+    - integers
+    - control
+    - effect
+    - newtype
+    - partial
+  test:
+    main: Test.Main
+    dependencies:
+      - spec
+      - spec-discovery
+      - spec-quickcheck
+      - quickcheck
+      - aff
+workspace:
+  packageSet:
+    registry: 61.2.0
+  extraPackages: {}
