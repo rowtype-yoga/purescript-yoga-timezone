@@ -5,16 +5,36 @@
         "path": "./",
         "core": {
           "dependencies": [
-            "datetime",
-            "enums",
-            "foreign",
-            "integers",
-            "maybe",
-            "newtype",
-            "prelude",
-            "strings",
-            "transformers",
-            "yoga-json"
+            {
+              "datetime": ">=6.1.0 <7.0.0"
+            },
+            {
+              "enums": ">=6.0.1 <7.0.0"
+            },
+            {
+              "foreign": ">=7.0.0 <8.0.0"
+            },
+            {
+              "integers": ">=6.0.0 <7.0.0"
+            },
+            {
+              "maybe": ">=6.0.0 <7.0.0"
+            },
+            {
+              "newtype": ">=5.0.0 <6.0.0"
+            },
+            {
+              "prelude": ">=6.0.1 <7.0.0"
+            },
+            {
+              "strings": ">=6.0.1 <7.0.0"
+            },
+            {
+              "transformers": ">=6.1.0 <7.0.0"
+            },
+            {
+              "yoga-json": ">=5.1.0 <6.0.0"
+            }
           ],
           "build_plan": [
             "arrays",
