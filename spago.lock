@@ -1,23 +1,19 @@
 {
   "workspace": {
     "packages": {
-      "iana-timezone": {
+      "yoga-timezone": {
         "path": "./",
         "core": {
           "dependencies": [
-            "arrays",
-            "control",
             "datetime",
-            "effect",
-            "either",
-            "foldable-traversable",
+            "enums",
             "foreign",
             "integers",
             "maybe",
             "newtype",
-            "partial",
             "prelude",
             "strings",
+            "transformers",
             "yoga-json"
           ],
           "build_plan": [
